@@ -39,12 +39,12 @@ I think its very important one side not to feel like they lost, there are no win
 The fact that there was a debate where the room was split signifies how hard the decision is.
 So even if your proposal doesn't get chosen it was important/good enough for a long debate, I take comfort in that.
 
-And we learned something! When I started writing code, I hated deleting a piece of code that I spent hours/days on.
+When I started writing code, I hated deleting a piece of code that I spent hours/days on.
 It felt like I was loosing something. 
 I don't really know what triggered it, but at some point I started reframing it.
 Instead of loosing something, I told myself that I learned something and I am now smarter than I was before.
 Phrasing it this way changed something how I looked at code. It was less of a work of art and more of a utility.
-I think many people have come to a similar realization recently with AI.
+I think many people have come to a similar realization recently with AI. Code as a commodity.
 However thinking this way has also made it easier for me to criticize others, which resulted in a few hurt feelings.
 
 I'm not sure what I wanted to say with this meandering blog post, maybe just that I like to work in a low ego environment with people that prioritize intellectual honesty over pushing their pet projects and that I am sorry if I seemed overly harsh in rejecting proposals in the last years.
